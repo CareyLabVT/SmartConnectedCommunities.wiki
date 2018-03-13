@@ -1,0 +1,34 @@
+# Hardware
+[Fitlet2](https://fit-iot.com/web/products/fitlet2/)
+
+## Hardware Specifications
+
+**CPU:** Celeron J3455 [CJ3455]
+
+**RAM:** 2 GB [D2]
+
+**Storage:** M.2 SATA 32 GB [M32S]
+
+**FACET-Card:** FC-PCI M.2 E-Key + mini-PCIe [FPCI]
+
+**WiFi:** 802.11ac + BT (Intel 8260AC) [WI8260]
+
+**mini PCIe modem:** Cellular antenna [J0]
+
+**Top cover:** Industrial top-cover [HTI]
+
+**Temperature range:** Extended temperature range -20°C to 70°C [TE]
+
+**DC input:** Standard DC input range 7V - 20V
+
+# Software
+
+## Operating System
+
+[Linux Mint 18.3 "Sylvia" - Cinnamon (64-bit)](https://linuxmint.com/edition.php?id=246)
+
+**OS Kernel:** 4.10.0-38-generic
+
+## Watchdog
+
+**Version:** watchdog version 5.15
