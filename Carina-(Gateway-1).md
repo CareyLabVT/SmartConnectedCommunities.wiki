@@ -29,6 +29,14 @@
 
 **OS Kernel:** 4.10.0-38-generic
 
-## Watchdog
+## Root FileSystem Protection
 
-**Version:** watchdog version 5.15
+**Package:** overlayroot
+
+**Version:** 0.27ubuntu1.5
+
+## Software Watchdog Daemon
+
+**Package:** watchdog
+
+**Version:** 5.15
