@@ -1,6 +1,8 @@
 # Hardware
 [Fitlet2](https://fit-iot.com/web/products/fitlet2/)
 
+**Dimensions:** 112mm * 84mm * 25mm (4.4" * 3.3" * 1")
+
 ## Hardware Specifications
 
 **CPU:** Celeron J3455 [CJ3455]
