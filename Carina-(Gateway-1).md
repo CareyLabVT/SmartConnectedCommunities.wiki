@@ -42,3 +42,39 @@
 **Package:** watchdog
 
 **Version:** 5.15
+
+## 4G Modem
+
+Install `wvdial`:
+```
+sudo apt update &&& sudo apt install -y wvdial
+sudo vi /etc/wvdial.conf
+```
+
+`/etc/wvdial.conf` content:
+```
+[Dialer Defaults]
+Init1 = ATZ
+Init2 = ATQ0 V1 E1 S0=0 &C1 &D2 +FCLASS=0
+Modem Type = Analog Modem
+Baud = 9600
+#New PPPD = yes
+Modem = /dev/ttyUSB0
+ISDN = 0
+Phone = *99***3#
+Password = vzw
+Username = 3524517277@vzw4g.com
+Stupid Mode = 1
+```
+
+Run wvdial:
+```
+sudo wvdial &
+```
+Network interface `ppp0` should be created and got IP. It won't show on the Network Manager.
+
+Stop wvdial:
+```
+sudo killall wvdial
+```
+
