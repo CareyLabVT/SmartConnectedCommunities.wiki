@@ -53,6 +53,7 @@ sudo vi /etc/wvdial.conf
 
 `/etc/wvdial.conf` content:
 ```
+
 [Dialer Defaults]
 Init1 = ATZ
 Init2 = ATQ0 V1 E1 S0=0 &C1 &D2 +FCLASS=0
@@ -62,8 +63,11 @@ Baud = 9600
 Modem = /dev/ttyUSB0
 ISDN = 0
 Phone = *99***3#
-Password = vzw
-Username = 3524517277@vzw4g.com
+Password = "blank"
+Username = "blank"
+#Phone = *99# #This may work for some modems.
+#Password = vzw #This may work for some modems.
+#Username = <phonenumber>@vzw4g.com #This may work for some modems.
 Stupid Mode = 1
 ```
 
