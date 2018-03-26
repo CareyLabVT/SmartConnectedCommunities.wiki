@@ -27,9 +27,15 @@
 
 ## Operating System
 
-[Linux Mint 18.3 "Sylvia" - Cinnamon (64-bit)](https://linuxmint.com/edition.php?id=246)
+Ubuntu 16.04 LTS Desktop (64-bit)
 
-**OS Kernel:** 4.10.0-38-generic
+**OS Kernel:** 4.13.0-37-generic
+
+## SSH
+
+```
+sudo apt update && sudo apt install -y openssh-server
+```
 
 ## Root FileSystem Protection
 
