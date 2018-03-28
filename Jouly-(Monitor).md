@@ -1,3 +1,3 @@
 ## Operating System
 
-Ubuntu 16.04 Desktop
+Ubuntu Desktop 16.04
