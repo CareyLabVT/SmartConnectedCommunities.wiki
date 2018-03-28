@@ -88,3 +88,8 @@ Stop wvdial:
 sudo killall wvdial
 ```
 
+# Clone UF Git Repo
+
+```
+git clone ssh://scc@<server-ip>/home/scc/SmartConnectedCommunities/SCCRawDataUF.git
+```
