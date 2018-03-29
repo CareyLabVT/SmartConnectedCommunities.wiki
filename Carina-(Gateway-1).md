@@ -118,6 +118,10 @@ ssh-copy-id remote-user@remote-server-ip
 ## Git Backup Script
 
 ```
+vi git-backup.sh
+```
+
+```
 #!/bin/bash
 
 cd /home/vd/SCCRawData
