@@ -88,7 +88,7 @@ Stop wvdial:
 sudo killall wvdial
 ```
 
-# Clone UF Git Repo
+## Clone UF Git Repo
 
 ```
 git clone ssh://scc@<server-ip>/home/scc/SmartConnectedCommunities/SCCRawDataUF.git
@@ -129,4 +129,15 @@ cd /home/vd/SCCRawDataUF
 git add .  
 git commit -m "Latest Update"
 git push
+```
+
+## Run Git Backup Script Periodically
+
+```
+crontab -e
+```
+Add to the end of the file (for every 6 hours):
+
+```
+0 */6 * * * /home/vd/Desktop/git-backup.sh
 ```
