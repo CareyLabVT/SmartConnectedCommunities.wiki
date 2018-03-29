@@ -102,8 +102,31 @@ Clone GitHub Repo:
 https://github.com/CareyLabVT/SCCRawData.git
 ```
 
-Add SSH-key to the GitHub Account.
+Add SSH-key to the GitHub Account: https://github.com/settings/keys
 
 ```
 git remote set-url origin git@github.com:CareyLabVT/SCCRawData.git
+```
+
+## Passwordless SSH Login to the Server
+
+```
+ssh-keygen -t rsa
+ssh-copy-id remote-user@remote-server-ip
+```
+
+## Git Backup Script
+
+```
+#!/bin/bash
+
+cd /home/vd/SCCRawData
+git add .  
+git commit -m "Latest Update"
+git push
+
+cd /home/vd/SCCRawDataUF
+git add .  
+git commit -m "Latest Update"
+git push
 ```
