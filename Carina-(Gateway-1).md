@@ -93,3 +93,17 @@ sudo killall wvdial
 ```
 git clone ssh://scc@<server-ip>/home/scc/SmartConnectedCommunities/SCCRawDataUF.git
 ```
+
+## GitHub
+
+Clone GitHub Repo:
+
+```
+https://github.com/CareyLabVT/SCCRawData.git
+```
+
+Add SSH-key to the GitHub Account.
+
+```
+git remote set-url origin git@github.com:CareyLabVT/SCCRawData.git
+```
