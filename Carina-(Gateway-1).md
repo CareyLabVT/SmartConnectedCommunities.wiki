@@ -145,3 +145,7 @@ Add to the end of the file (for every 6 hours):
 ```
 0 */6 * * * /home/vd/Desktop/git-backup.sh
 ```
+
+## Automount SSD Hard Drive on Startup
+
+Run "Disks" utility on Ubuntu and select "Edit Mount Options" for the SSD drive.
