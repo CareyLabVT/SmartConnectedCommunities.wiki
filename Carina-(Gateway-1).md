@@ -131,7 +131,7 @@ git push
 
 cd /home/vd/SCCRawDataUF
 git add .  
-git commit -m "Latest Update"
+git commit -m "Auto-commit $(date +"%D %T")"
 git push
 ```
 
