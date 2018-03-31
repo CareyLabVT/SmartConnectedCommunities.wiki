@@ -49,6 +49,11 @@ sudo apt update && sudo apt install -y openssh-server
 
 **Version:** 5.15
 
+```
+sudo apt update && sudo apt install watchdog
+sudo systemctl enable watchdog
+```
+
 ## 4G Modem
 
 Install `wvdial`:
