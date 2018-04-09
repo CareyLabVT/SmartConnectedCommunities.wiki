@@ -1,6 +1,38 @@
+## Dataloggers
+
+### CR3000 Micrologger
+
+[CR3000 Product Page](https://www.campbellsci.com/cr3000)
+
+[CR3000 Brochure](https://s.campbellsci.com/documents/us/product-brochures/b_cr3000.pdf)
+
+[CR3000 Manual](https://s.campbellsci.com/documents/us/manuals/cr3000.pdf)
+
+### CR6 Measurement and Control Datalogger
+
+[CR6 Product Page](https://www.campbellsci.com/cr6)
+
+[CR6 Brochure](https://s.campbellsci.com/documents/us/product-brochures/b_cr6.pdf)
+
+[CR6 Manual](https://s.campbellsci.com/documents/us/manuals/cr6.pdf)
+
+[CR6 Getting Started Guide](https://s.campbellsci.com/documents/us/manuals/cr6-getting-started-guide.pdf)
+
+[CR6 Getting Started Tutorial (Slides)](https://www.campbellsci.com/videos/cr6-getting-started-tutorial#slide=133)
+
+## Datalogger Starter Software (Free)
+
+[PC200W](https://www.campbellsci.com/pc200w)
+
+## Datalogger Support Software
+
+[LoggerNet](https://www.campbellsci.com/loggernet)
+
 ## FTP Streaming
 
 Transferring Data from the Datalogger to a Computer Using the Ethernet Cable and FTP Protocol
+
+Note: Datalogger IP address and the FTP server IP address need to be in the same range. The easiest way would be to assign them static IP addresses, for instance, 192.168.5.1/24 and 192.168.5.2/24.
 
 [FTP Streaming Manual](https://s.campbellsci.com/documents/us/technical-papers/ftp-streaming.pdf)
 
@@ -24,3 +56,14 @@ The NL121 requires CR3000 operating system version to be at least 28.
 
 [Sending an OS to a Local Datalogger (Video)](https://www.campbellsci.com/videos/sending-an-os-to-a-local-datalogger-part-1)
 
+## Manually Collecting Data
+
+[Use PC200W to Send a Program and Collect Data (Video)](https://www.campbellsci.com/videos/use-pc200w-to-send-a-program-and-collect-data-quickstart-part-4)
+
+## Datalogger Programming
+
+CRBasic is Campbell Scientific programming language for the dataloggers.
+
+[CRBasic Programming Manual - Page 258](https://s.campbellsci.com/documents/cn/manuals/loggernet.pdf)
+
+[Datalogger Programming (Slides)](https://www.campbellsci.com/videos/datalogger-programming#slide=108)
