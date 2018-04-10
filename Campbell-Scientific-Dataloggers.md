@@ -67,3 +67,9 @@ CRBasic is Campbell Scientific programming language for the dataloggers.
 [CRBasic Programming Manual - Page 258](https://s.campbellsci.com/documents/cn/manuals/loggernet.pdf)
 
 [Datalogger Programming (Slides)](https://www.campbellsci.com/videos/datalogger-programming#slide=108)
+
+## Datalogger's Lithium Battery
+
+Dataloggers have an internal Lithium battery which is expected to last for 3 to 5 years. If there is a problem in powering up the datalogger or connecting to that, it may be related to the Lithium battery.
+
+[The Lithium Battery](https://www.campbellsci.com/blog/datalogger-spare-tire-lithium-battery)
