@@ -205,3 +205,24 @@ EndProg
 
 ## TeamViewer
 **ID:** 941 348 011
+
+## Minicom
+
+Install:
+
+```
+sudo apt install minicom
+```
+
+Configuration:
+
+```
+sudo minicom -s -o
+```
+
+AT Commands:
+
+```
+AT
+AT+CSQ
+```
