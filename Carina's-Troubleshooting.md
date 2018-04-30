@@ -1,15 +1,48 @@
 ## Check Signal Strength
 
-Hang up the modem dialler:
+Run this command:
 
 ```
-sudo killall wvdial
+signal
 ```
 
-Dial again:
+The output should be like this:
 
 ```
-sudo wvdial &
+--> WvDial: Internet dialer version 1.61
+--> Initializing modem.
+--> Sending: ATZ
+ATZ
+OK
+--> Sending: ATQ0 V1 E1 S0=0 &C1 &D2 +FCLASS=0
+ATQ0 V1 E1 S0=0 &C1 &D2 +FCLASS=0
+OK
+--> Sending: AT+CSQ
+AT+CSQ
++CSQ: 25,99
+OK
+--> Modem initialized.
+--> Sending: ATDT*99***3#
+--> Waiting for carrier.
+ATDT*99***3#
+CONNECT EDGE
+--> Carrier detected.  Starting PPP immediately.
+--> Starting pppd at Sun Apr 29 16:03:06 2018
+--> Pid of pppd: 6872
+--> Using interface ppp0
+--> pppd: *[7f]
+--> pppd: *[7f]
+--> pppd: *[7f]
+--> pppd: *[7f]
+--> pppd: *[7f]
+--> local  IP address 100.108.98.88
+--> pppd: *[7f]
+--> remote IP address 10.64.64.64
+--> pppd: *[7f]
+--> primary   DNS address 198.224.138.129
+--> pppd: *[7f]
+--> secondary DNS address 198.224.137.129
+--> pppd: *[7f]
 ```
 
 You can find the signal strength in the results, similar to the following:
@@ -32,7 +65,7 @@ AT+CSQ
 
 > Now to get the signal level,  
 > AT+CSQ  
-> +Csq: 25,99  
+> +CSQ: 25,99  
 > OK  
 
 > The RSSI values returned by the CSQ command is mapped to dBm value in the table below. In the above example, rssi value of 25 corresponds to -63 dBm which implies an excellent signal condition.  
@@ -75,3 +108,12 @@ RSSI 	 dBm 	Condition
 ```
 
 [Source](http://m2msupport.net/m2msupport/signal-quality/)
+
+If there occurred the following errors running the `signal` command, wait for a few minutes and try again:
+
+```
+--> WvDial: Internet dialer version 1.61
+--> Cannot open /dev/ttyUSB0: Device or resource busy
+--> Cannot open /dev/ttyUSB0: Device or resource busy
+--> Cannot open /dev/ttyUSB0: Device or resource busy
+```
