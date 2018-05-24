@@ -4,6 +4,12 @@
 
 #### Create Data Package
 
-```
+**To the Staging Directory:**
+```bash
 curl -i -u "uid=carylab9,o=EDI,dc=edirepository,dc=org" -H "Content-data-binary @edi.100.1.xml -X POST https://pasta-s.lternet.edu/package/eml
+```
+
+**To the Production Directory:**
+```bash
+curl -i -u "uid=carylab9,o=EDI,dc=edirepository,dc=org" -H "Content-data-binary @edi.100.1.xml -X POST https://pasta.lternet.edu/package/eml
 ```
