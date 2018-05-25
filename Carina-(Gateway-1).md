@@ -39,64 +39,27 @@ sudo apt update && sudo apt install -y openssh-server
 
 ## Root FileSystem Protection
 
-**Package:** overlayroot
-
-**Version:** 0.27ubuntu1.5
+```
+sudo apt install overlayroot
+```
 
 ## Software Watchdog Daemon
-
-**Package:** watchdog
-
-**Version:** 5.15
 
 ```
 sudo apt update && sudo apt install watchdog
 sudo systemctl enable watchdog
 ```
 
-## 4G Modem
+## Install Git
 
-Install `wvdial`:
 ```
-sudo apt update &&& sudo apt install -y wvdial
-sudo vi /etc/wvdial.conf
-```
-
-`/etc/wvdial.conf` content:
-```
-
-[Dialer Defaults]
-Init1 = ATZ
-Init2 = ATQ0 V1 E1 S0=0 &C1 &D2 +FCLASS=0
-Modem Type = Analog Modem
-Baud = 9600
-#New PPPD = yes
-Modem = /dev/ttyUSB0
-ISDN = 0
-Phone = *99***3#
-Password = "blank"
-Username = "blank"
-#Phone = *99# #This may work for some modems.
-#Password = vzw #This may work for some modems.
-#Username = <phonenumber>@vzw4g.com #This may work for some modems.
-Stupid Mode = 1
-```
-
-Run wvdial:
-```
-sudo wvdial &
-```
-Network interface `ppp0` should be created and got IP. It won't show on the Network Manager.
-
-Stop wvdial:
-```
-sudo killall wvdial
+sudo apt install git
 ```
 
 ## Clone UF Git Repo
 
 ```
-git clone ssh://scc@<server-ip>/home/scc/SmartConnectedCommunities/SCCRawDataUF.git
+git clone ssh://scc@<server-ip>/home/scc/SmartConnectedCommunities/SCCDataUF.git
 ```
 
 ## GitHub
@@ -104,13 +67,13 @@ git clone ssh://scc@<server-ip>/home/scc/SmartConnectedCommunities/SCCRawDataUF.
 Clone GitHub Repo:
 
 ```
-https://github.com/CareyLabVT/SCCRawData.git
+https://github.com/CareyLabVT/SCCData.git
 ```
 
 Add SSH-key to the GitHub Account: https://github.com/settings/keys
 
 ```
-git remote set-url origin git@github.com:CareyLabVT/SCCRawData.git
+git remote set-url origin git@github.com:CareyLabVT/SCCData.git
 ```
 
 ## Passwordless SSH Login to the Server
@@ -118,26 +81,6 @@ git remote set-url origin git@github.com:CareyLabVT/SCCRawData.git
 ```
 ssh-keygen -t rsa
 ssh-copy-id remote-user@remote-server-ip
-```
-
-## Git Backup Script
-
-```
-vi git-backup.sh
-```
-
-```
-#!/bin/bash
-
-cd /home/vd/SCCRawData
-git add .  
-git commit -m "Latest Update"
-git push
-
-cd /home/vd/SCCRawDataUF
-git add .  
-git commit -m "Auto-commit $(date +"%D %T")"
-git push
 ```
 
 ## Run Git Backup Script Periodically
@@ -198,7 +141,7 @@ BeginProg
  Delay(1,10,Sec)
  'Create file named FTP_Tutorial_1.csv and append data to the file every 5 minutes
  FTPResult=FTPClient ("192.168.1.5", "user", "password", "FTPTest",
-"/data/SCCRawData/CR3000.csv", 9, 0, 5, Min, -1008)
+"/data/SCCData/CR3000.csv", 9, 0, 5, Min, -1008)
  Loop
 EndProg
 ```
@@ -206,23 +149,22 @@ EndProg
 ## TeamViewer
 **ID:** 941 348 011
 
-## Minicom
-
-Install:
+## Manipulating the Routing Metrics
 
 ```
-sudo apt install minicom
+sudo apt install ifmetric
 ```
 
-Configuration:
-
 ```
-sudo minicom -s -o
+ifmetric INTERFACE [METRIC]
 ```
 
-AT Commands:
+## Monitoring Network Traffic
 
 ```
-AT
-AT+CSQ
+sudo apt install vnstat
+```
+```
+sudo vnstat -u -i [interface]
+sudo vnstat -i [interface]
 ```
