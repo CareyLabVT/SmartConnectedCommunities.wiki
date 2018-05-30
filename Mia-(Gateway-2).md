@@ -29,4 +29,8 @@
 
 Ubuntu 18.04 LTS Desktop (64-bit)
 
-**OS Kernel:** 
+**OS Kernel:** 4.15.0-22-generic
+
+## TeamViewer
+
+**ID:** 913 922 213
