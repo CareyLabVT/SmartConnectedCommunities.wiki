@@ -10,6 +10,17 @@ ifconfig
 ping 8.8.8.8
 ```
 
+## Check Internet Connectivity Using a Specific Network Interface
+
+```
+ping -I <interface_name> 8.8.8.8
+```
+
+For instance:
+```
+ping -I eno1 8.8.8.8
+```
+
 ## Check IPOP VPN Connectivity
 
 ```
