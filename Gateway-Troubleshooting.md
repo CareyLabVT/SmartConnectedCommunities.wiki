@@ -33,6 +33,8 @@ ping 192.168.10.1
 route
 ```
 
+The network interface with the internet connection, not the datalogger interface, should be at the top.
+
 ## Check Uptime
 
 ```
