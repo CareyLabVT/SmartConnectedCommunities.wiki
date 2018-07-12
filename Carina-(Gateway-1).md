@@ -149,6 +149,10 @@ EndProg
 ## TeamViewer
 **ID:** 941 348 011
 
+## TeamViewer IoT Agent
+
+[Install-TeamViewer-IoT-Agent](https://community.teamviewer.com/t5/TeamViewer-IoT-Knowledge-Base/Install-TeamViewer-IoT-Agent/ta-p/17084)
+
 ## Manipulating the Routing Metrics
 
 ```
