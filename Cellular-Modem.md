@@ -7,4 +7,4 @@ Each SIM card with a plan must be assigned to a single device by IMEI. It's not 
 
 ## USB Port
 
-For using the Novatel USB730L modem, USB 2.0 ports in the front of the gateway seem to provide a more stable internet connection than USB 3.0 ports in the back.
+For using the Novatel USB730L modem, USB 2.0 ports in the front of the gateway seem to provide a more stable internet connection than USB 3.0 ports in the back. 
