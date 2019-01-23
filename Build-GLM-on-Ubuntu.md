@@ -1,5 +1,16 @@
 ```
-sudo apt install git gfortran-8 libnetcdf-dev libgd-dev -y
+sudo vi /etc/apt/sources.list
+```
+Add the following line:
+
+```
+deb http://cz.archive.ubuntu.com/ubuntu bionic main universe
+```
+
+Then:
+
+```
+sudo apt update && apt install git gfortran-8 libnetcdf-dev libgd-dev -y
 mkdir AquaticEcoDynamics
 cd AquaticEcoDynamics
 
@@ -22,8 +33,13 @@ git clone https://github.com/AquaticEcoDynamics/GLM.git
 cd GLM
 FC=gfortran-8 ./build_glm.sh
 
-mkdir ~/.local/bin
-ln -s $(realpath glm) ~/.local/bin/glm
+sudo ln -s $(realpath glm) /usr/local/bin
+```
+
+Run GLM:
+
+```
+glm
 ```
 
 [Source](https://github.com/AquaticEcoDynamics/GLM/issues/10#issuecomment-456713366)
