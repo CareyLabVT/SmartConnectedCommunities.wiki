@@ -42,4 +42,6 @@ Run GLM:
 glm
 ```
 
+Afterward, undo the change to the `/etc/apt/sources.list` file.
+
 [Source](https://github.com/AquaticEcoDynamics/GLM/issues/10#issuecomment-456713366)
