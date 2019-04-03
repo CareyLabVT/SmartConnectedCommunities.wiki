@@ -43,8 +43,45 @@ sudo cp /etc/fstab /etc/fstab.old
 echo "/dev/sda1 /data auto nosuid,nodev,nofail,x-gvfs-show 0 0" | sudo tee -a /etc/fstab
 ```
 
-## Git Push Just the Current Branch to a Branch of the Same Name
+## IPOP VPN Service
 
+```
+sudo vim /etc/systemd/system/ipopTincan.service
+```
+```
+[Unit]
+Description=IPOP Tincan service
+After=network.target
+
+[Service]
+ExecStart=/home/scc/applications/ipopbin/ipop-tincan
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```
+sudo vim /etc/systemd/system/ipopController.service
+```
+```
+[Unit]
+Description=IPOP controller service
+After=ipopTincan.service
+
+[Service]
+WorkingDirectory=/home/scc/applications/ipopbin
+ExecStart=/usr/bin/python -m controller.Controller -c config/gvpn-config.json
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```
+sudo systemctl enable ipopTincan ipopController
+sudo systemctl start ipopTincan ipopController
+```
+
+## Git Push Just the Current Branch to a Branch of the Same Name
 
 ```
 git config --global push.default current
