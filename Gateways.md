@@ -1,3 +1,13 @@
+## Auto-mount Harddrive at System Startup
+
+```
+sudo mkdir /data
+sudo chown scc:scc /data
+sudo mount /dev/sda1 /data
+sudo cp /etc/fstab /etc/fstab.old
+echo "/dev/sda1 /data auto nosuid,nodev,nofail,x-gvfs-show 0 0" | sudo tee -a /etc/fstab
+```
+
 ## Git Push Just the Current Branch to a Branch of the Same Name
 
 
