@@ -43,6 +43,12 @@ sudo cp /etc/fstab /etc/fstab.old
 echo "/dev/sda1 /data auto nosuid,nodev,nofail,x-gvfs-show 0 0" | sudo tee -a /etc/fstab
 ```
 
+## Python 2
+
+```
+sudo apt install python-minimal -y
+```
+
 ## IPOP VPN Service
 
 ```
