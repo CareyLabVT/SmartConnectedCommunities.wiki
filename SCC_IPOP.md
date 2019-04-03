@@ -1,6 +1,6 @@
 # SCC_IPOP VM on ChristBook
 
-**IP Address:** 192.168.10.12
+**IP Address:** 192.168.10.2
 
 ## Carina
 
