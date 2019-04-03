@@ -1,3 +1,19 @@
+## Wakeup from Power-off State by RTC Alarm
+
+### Using Bios Settings
+
+Bios > Advanced > S5 RTC Wake Settings > Wake system from S5 > Fixed Time
+
+### Using Linux Kernel Feature
+
+```
+sudo rtcwake -m mem -s 30 #Wake up from Standby in 30 Seconds
+sudo rtcwake -m off -s 30 #Wake up from Shutdown in 30 Seconds
+sudo rtcwake -m mem --date 09:00 #Wake up from Shutdown at 9:00 AM
+```
+
+[Reference](https://www.maketecheasier.com/alarm-automatically-power-on-linux/)
+
 ## Update the Time
 
 ```
