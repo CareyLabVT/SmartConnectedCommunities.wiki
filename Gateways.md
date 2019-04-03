@@ -1,3 +1,10 @@
+## Update the Time
+
+```
+sudo apt install ntpdate -y
+sudo ntpdate -buv ntp.ubuntu.com
+```
+
 ## Change Timezone to EST
 
 ```
