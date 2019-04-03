@@ -19,7 +19,7 @@
 
 **Top cover:** Industrial top-cover [HTI]
 
-**Temperature range:** Extended temperature range -20°C to 70°C [TE]
+**Temperature range:** Industrial temperature range: -40°C to 85°C [T]
 
 **DC input:** Standard DC input range 7V - 20V
 
