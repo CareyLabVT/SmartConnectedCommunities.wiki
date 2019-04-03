@@ -1,3 +1,9 @@
+## Change Timezone to EST
+
+```
+sudo timedatectl set-timezone EST
+```
+
 ## Auto-mount Harddrive at System Startup
 
 ```
