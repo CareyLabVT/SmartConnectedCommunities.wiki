@@ -4,6 +4,12 @@
 sudo timedatectl set-timezone EST
 ```
 
+## Install Vim
+
+```
+sudo apt install vim -y
+```
+
 ## Auto-mount Harddrive at System Startup
 
 ```
