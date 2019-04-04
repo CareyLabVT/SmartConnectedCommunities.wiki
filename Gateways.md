@@ -9,7 +9,7 @@ Bios > Advanced > S5 RTC Wake Settings > Wake system from S5 > Fixed Time
 ```
 sudo rtcwake -m mem -s 30 #Wake up from Standby in 30 Seconds
 sudo rtcwake -m off -s 30 #Wake up from Shutdown in 30 Seconds
-sudo rtcwake -m mem --date 09:00 #Wake up from Shutdown at 9:00 AM
+sudo rtcwake -m off --date 09:00 #Wake up from Shutdown at 9:00 AM
 ```
 
 [Reference](https://www.maketecheasier.com/alarm-automatically-power-on-linux/)
