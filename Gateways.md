@@ -117,6 +117,13 @@ git remote set-url origin git@github.com:CareyLabVT/SCCData.git
 git config --global push.default current
 ```
 
+## Monitor Network Traffic
+
+```
+sudo apt install vnstat -y
+sudo vnstat -i [interface]
+```
+
 ## Additional Packages
 - [teamviewer-iot-agent](https://teamviewer-iot.com/)
 - [usb_modeswitch](http://www.draisberghof.de/usb_modeswitch/)
