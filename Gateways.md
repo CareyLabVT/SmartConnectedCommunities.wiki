@@ -87,16 +87,24 @@ sudo systemctl enable ipopTincan ipopController
 sudo systemctl start ipopTincan ipopController
 ```
 
-## Git Push Just the Current Branch to a Branch of the Same Name
+## SSH Key
 
 ```
-git config --global push.default current
+ssh-keygen -t rsa -b 4096 -C "your_email@domain.com"
 ```
+
+Add SSH Public Key to Your GitHub Account: https://github.com/settings/keys
 
 ## Git Push Using SSH Key
 
 ```
 git remote set-url origin git@github.com:CareyLabVT/SCCData.git
+```
+
+## Git Push Just the Current Branch to a Branch of the Same Name
+
+```
+git config --global push.default current
 ```
 
 ## Additional Packages
