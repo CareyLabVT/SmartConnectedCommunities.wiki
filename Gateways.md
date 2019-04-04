@@ -87,13 +87,19 @@ sudo systemctl enable ipopTincan ipopController
 sudo systemctl start ipopTincan ipopController
 ```
 
-## SSH Key
+## Generate SSH Key
 
 ```
 ssh-keygen -t rsa -b 4096 -C "your_email@domain.com"
 ```
 
 Add SSH Public Key to Your GitHub Account: https://github.com/settings/keys
+
+## Passwordless SSH Login to the Server
+
+```
+ssh-copy-id remote-user@remote-server-ip
+```
 
 ## Git Push Using SSH Key
 
