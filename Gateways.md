@@ -14,6 +14,10 @@ sudo rtcwake -m off --date 09:00 #Wake up from Shutdown at 9:00 AM
 
 [Reference](https://www.maketecheasier.com/alarm-automatically-power-on-linux/)
 
+## Watchdog Configuration
+
+[Source](http://www.fit-pc.com/wiki/index.php/Linux_Mint:_Watchdog_configuration)
+
 ## Update the Time
 
 ```
