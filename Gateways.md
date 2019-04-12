@@ -91,6 +91,31 @@ sudo systemctl enable ipopTincan ipopController
 sudo systemctl start ipopTincan ipopController
 ```
 
+### Setup FTP Server
+
+Install FTP Server:
+
+```
+sudo apt update && sudo apt install vsftpd
+```
+
+Change the Configurations:
+
+```
+sudo vi /etc/vsftpd.conf
+```
+
+Uncomment the following line:
+```
+write_enable=YES
+```
+
+Restart `vsftpd`:
+
+```
+sudo systemctl restart vsftpd.service
+```
+
 ## Generate SSH Key
 
 ```
