@@ -146,7 +146,17 @@ git config --global push.default current
 
 ```
 sudo apt install vnstat -y
-sudo vnstat -i [interface]
+```
+
+Create a DB for the interface in the first run:
+
+```
+sudo vnstat -u -i [interface]
+```
+
+Get the Statistics:
+```
+vnstat -i [interface]
 ```
 
 ## Additional Packages
