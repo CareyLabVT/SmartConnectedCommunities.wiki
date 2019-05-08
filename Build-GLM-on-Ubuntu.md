@@ -10,7 +10,7 @@ deb http://cz.archive.ubuntu.com/ubuntu bionic main universe
 Then:
 
 ```
-sudo apt update && apt install git gfortran-8 libnetcdf-dev libgd-dev -y
+sudo apt update && sudo apt install git gfortran-8 libnetcdf-dev libgd-dev -y
 mkdir AquaticEcoDynamics
 cd AquaticEcoDynamics
 
