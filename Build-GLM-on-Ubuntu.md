@@ -4,7 +4,7 @@ sudo vi /etc/apt/sources.list
 Add the following line:
 
 ```
-deb http://cz.archive.ubuntu.com/ubuntu bionic main universe
+deb http://us.archive.ubuntu.com/ubuntu bionic main universe
 ```
 
 Then:
