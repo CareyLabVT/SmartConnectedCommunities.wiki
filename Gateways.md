@@ -159,6 +159,13 @@ Get the Statistics:
 vnstat -i [interface]
 ```
 
+## System Monitoring
+"atop, An advanced interactive monitor for Linux-systems"
+
+```
+sudo apt install atop -y
+```
+
 ## Additional Packages
 - [teamviewer-iot-agent](https://teamviewer-iot.com/)
 - [usb_modeswitch](http://www.draisberghof.de/usb_modeswitch/)
