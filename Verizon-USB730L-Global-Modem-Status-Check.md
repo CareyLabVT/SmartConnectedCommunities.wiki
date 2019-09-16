@@ -1,0 +1,67 @@
+## Check the Health Status of the System
+
+### Check if the USB modem has been recognized
+
+```scc@mia:~$ lsusb
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 001 Device 003: ID 8087:0a2b Intel Corp. 
+Bus 001 Device 002: ID 04b4:6570 Cypress Semiconductor Corp. 
+Bus 001 Device 029: ID 1410:9031 Novatel Wireless 
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+```
+
+### Check if `rndis` module is loaded (It shouldn't be. So the output should be empty.)
+
+```
+scc@mia:~$ lsmod | grep rndis
+```
+
+### Check if the modem network interface (`enx0015ff030033` here) is loaded
+
+```
+scc@mia:~$ ip a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+2: enp2s0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN group default qlen 1000
+    link/ether 00:01:c0:20:56:c6 brd ff:ff:ff:ff:ff:ff
+3: eno1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether 00:01:c0:20:56:cc brd ff:ff:ff:ff:ff:ff
+    inet 128.173.186.22/22 brd 128.173.187.255 scope global eno1
+       valid_lft forever preferred_lft forever
+    inet6 2001:468:c80:610b:201:c0ff:fe20:56cc/64 scope global dynamic mngtmpaddr 
+       valid_lft 2591938sec preferred_lft 604738sec
+    inet6 fe80::201:c0ff:fe20:56cc/64 scope link 
+       valid_lft forever preferred_lft forever
+4: wlp1s0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN group default qlen 1000
+    link/ether 60:f6:77:df:23:07 brd ff:ff:ff:ff:ff:ff
+5: ipop: <BROADCAST,MULTICAST,NOARP,UP,LOWER_UP> mtu 1280 qdisc fq_codel state UNKNOWN group default qlen 1000
+    link/ether 62:d8:98:1b:f0:60 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.10.12/16 brd 192.168.255.255 scope global ipop
+       valid_lft forever preferred_lft forever
+    inet6 fd50:dbc:41f2:4a3c:b7e5:e403:6281:f1fd/64 scope global 
+       valid_lft forever preferred_lft forever
+    inet6 fe80::60d8:98ff:fe1b:f060/64 scope link 
+       valid_lft forever preferred_lft forever
+25: enx0015ff030033: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 00:15:ff:03:00:33 brd ff:ff:ff:ff:ff:ff
+    inet 100.97.156.57/30 brd 100.97.156.59 scope global dynamic enx0015ff030033
+       valid_lft 1289sec preferred_lft 1289sec
+    inet6 2600:1003:b858:21fa:215:ffff:fe03:33/64 scope global dynamic mngtmpaddr noprefixroute 
+       valid_lft 86395sec preferred_lft 14395sec
+    inet6 fe80::215:ffff:fe03:33/64 scope link 
+       valid_lft forever preferred_lft forever
+```
+
+### Check if you can `ping` Google
+
+```
+scc@mia:~$ ping 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=55 time=7.01 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=55 time=7.02 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=55 time=7.00 ms
+```
