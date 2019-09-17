@@ -1,25 +1,45 @@
 ## Check the Health Status of the System
 
-### Check if the USB modem has been recognized
+### Check if the USB modem ("Novatel Wireless") has been recognized
 
-```scc@mia:~$ lsusb
+```
+$ lsusb
 Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 Bus 001 Device 003: ID 8087:0a2b Intel Corp. 
 Bus 001 Device 002: ID 04b4:6570 Cypress Semiconductor Corp. 
-Bus 001 Device 029: ID 1410:9031 Novatel Wireless 
+Bus 001 Device 004: ID 1410:9031 Novatel Wireless 
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+```
+
+The device number for "Novatel Wireless" should be a small number (`004` here) and stay unchanged unless we reset the modem. If it keeps changing to larger numbers, it means the device is registering and unregistering frequently and that's a sign of connection instability.
+
+### Check the device derivers messages
+
+```
+$ dmesg
+...
+[    9.495311] cdc_ether 1-4:1.0 enx0015ff080733: renamed from eth0
+...
+```
+
+What we shouldn't see in the messages:
+
+```
+...
+[    9.495311] rndis_host 1-4:1.0 enx0015ff080733: renamed from eth0
+...
 ```
 
 ### Check if `rndis` module is loaded (It shouldn't be. So the output should be empty.)
 
 ```
-scc@mia:~$ lsmod | grep rndis
+$ lsmod | grep rndis
 ```
 
-### Check if the modem network interface (`enx0015ff030033` here) is loaded
+### Check if the modem network interface (`enx0015ff030033` here) is loaded and have an IP address assigned to (`100.97.156.57` here)
 
 ```
-scc@mia:~$ ip a
+$ ip a
 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
     inet 127.0.0.1/8 scope host lo
@@ -55,6 +75,8 @@ scc@mia:~$ ip a
     inet6 fe80::215:ffff:fe03:33/64 scope link 
        valid_lft forever preferred_lft forever
 ```
+
+If the cellular network interface gets an IP, it means the connection is established, even if internet activities are quite limited because of bad reception.
 
 ### Check if you can `ping` Google
 
