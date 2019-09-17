@@ -30,6 +30,8 @@ What we shouldn't see in the messages:
 ...
 ```
 
+'rndis' module is problematic for this modem and shouldn't get loaded. `cdc_ether` is the alternate module which works fine.
+
 ### Check if `rndis` module is loaded (It shouldn't be. So the output should be empty.)
 
 ```
