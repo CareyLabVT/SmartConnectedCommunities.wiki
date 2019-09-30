@@ -1,6 +1,9 @@
+To install prerequisites:
+
 ```
 sudo vi /etc/apt/sources.list
 ```
+
 Add the following line:
 
 ```
@@ -11,6 +14,18 @@ Then:
 
 ```
 sudo apt update && sudo apt install git gfortran-8 libnetcdf-dev libgd-dev -y
+```
+
+Make gfortran-8 the default gfortran:
+
+```
+sudo rm /usr/bin/gfortran
+sudo ln -s /usr/bin/gfortran-8 /usr/bin/gfortran
+```
+
+Then start building:
+
+```
 mkdir AquaticEcoDynamics
 cd AquaticEcoDynamics
 
