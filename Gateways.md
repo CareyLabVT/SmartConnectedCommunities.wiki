@@ -142,6 +142,9 @@ git remote set-url origin git@github.com:CareyLabVT/SCCData.git
 git config --global push.default current
 ```
 
+## Enable Git LFS (Large File Storage)
+[Git LFS](https://git-lfs.github.com/)
+
 ## Monitor Network Traffic
 
 ```
