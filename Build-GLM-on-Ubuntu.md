@@ -57,6 +57,12 @@ Run GLM:
 glm
 ```
 
+To re-build a package, first clear the directory and then build again:
+
+```
+make clean
+```
+
 Afterward, undo the change to the `/etc/apt/sources.list` file.
 
 [Source](https://github.com/AquaticEcoDynamics/GLM/issues/10#issuecomment-456713366)
