@@ -1,3 +1,6 @@
+## Bios Update
+[Source](http://www.fit-pc.com/wiki/index.php/Fitlet2:_BIOS_Update])
+
 ## Wakeup from Power-off State by RTC Alarm
 
 ### Using Bios Settings
