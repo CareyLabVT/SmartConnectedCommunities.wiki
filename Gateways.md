@@ -1,13 +1,7 @@
 ## Bios Update
 [Source](http://www.fit-pc.com/wiki/index.php/Fitlet2:_BIOS_Update])
 
-## Wakeup from Power-off State by RTC Alarm
-
-### Using Bios Settings
-
-Bios > Advanced > S5 RTC Wake Settings > Wake system from S5 > Fixed Time
-
-### Using Linux Kernel Feature
+## Wakeup from Power-off Using Linux Kernel Feature
 
 ```
 sudo rtcwake -m mem -s 30 #Wake up from Standby in 30 Seconds
