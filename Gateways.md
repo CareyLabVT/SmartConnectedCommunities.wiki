@@ -169,3 +169,8 @@ sudo apt install atop -y
 ## Additional Packages
 - [teamviewer-iot-agent](https://teamviewer-iot.com/)
 - [usb_modeswitch](http://www.draisberghof.de/usb_modeswitch/)
+
+## Best Practices
+
+- The USB modems are plug and play and don't need any configuration to work. Trying to configure them may result in unstable connections.
+- The gateway may not recognize the SD card after insertion. In that case, removing and reinserting that should fix the issue.
