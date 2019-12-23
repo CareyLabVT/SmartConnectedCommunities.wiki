@@ -11,3 +11,9 @@ Ubuntu Desktop 16.04
 ## Git Server
 
 [Source](http://codeboarding.com/2017/02/16/setup-a-private-git-server/)
+
+## S-nail Mail Service
+
+```shell
+sudo apt-get update -y && sudo apt-get install -y s-nail
+```
