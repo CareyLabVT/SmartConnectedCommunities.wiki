@@ -1,6 +1,12 @@
 ## Bios Update
 [Source](http://www.fit-pc.com/wiki/index.php/Fitlet2:_BIOS_Update])
 
+## Disable Automatic Update
+[Source](https://linuxconfig.org/disable-automatic-updates-on-ubuntu-18-04-bionic-beaver-linux)
+
+## Set Linux Kernel on Hold from Upgrades
+[Source](https://askubuntu.com/questions/938494/how-to-i-prevent-ubuntu-from-kernel-version-upgrade-and-notification)
+
 ## Wakeup from Power-off Using Linux Kernel Feature
 
 ```
