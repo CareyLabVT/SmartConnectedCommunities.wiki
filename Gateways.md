@@ -4,6 +4,9 @@
 ## Disable Automatic Update
 [Source](https://linuxconfig.org/disable-automatic-updates-on-ubuntu-18-04-bionic-beaver-linux)
 
+## Disable Unattended Upgrade
+[source](https://www.ostechnix.com/how-to-disable-unattended-upgrades-on-ubuntu/)
+
 ## Set Linux Kernel on Hold from Upgrades
 [Source](https://askubuntu.com/questions/938494/how-to-i-prevent-ubuntu-from-kernel-version-upgrade-and-notification)
 
