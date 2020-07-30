@@ -22,3 +22,21 @@
 **Contact:** Vahid, Adrienne  
 **Action:** Kernel Rollback from 5.3.0-62-generic to 5.3.0-53-generic  
 **Status:** Completed  
+
+
+**Date:** Monday, July 27, 2020  
+**Location:** FCR  
+**Event:** Mia Down  
+**Description:** Mia Down Due to Power Outage  
+**Contact:** Vahid, FCR Crew  
+**Action:** Resolve Power Issue  
+**Status:** Completed  
+
+
+**Date:** Thursday, July 30, 2020  
+**Location:** FCR  
+**Event:** Zoe's Logs Not Pushed  
+**Description:** Zoe's logs Not Pushed Due to Git Issue  
+**Contact:** Vahid  
+**Action:** Resolve Git Issue  
+**Status:** Pending  
