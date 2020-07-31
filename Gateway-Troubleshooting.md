@@ -1,7 +1,7 @@
 ## Check Network Interfaces
 
 ```
-ifconfig
+ip a
 ```
 
 ## Check Internet Connectivity
@@ -26,14 +26,6 @@ ping -I enx0015ff025968 8.8.8.8
 ```
 ping 192.168.10.1
 ```
-
-## Check the IP Route Table
-
-```
-route
-```
-
-The network interface with the internet connection, not the datalogger interface, for instance `enx0015ff025968` should be at the top.
 
 ## Check Uptime
 
