@@ -32,9 +32,9 @@
 
 Transferring Data from the Datalogger to a Computer Using the Ethernet Cable and FTP Protocol
 
-**Note 1:** Settings can be accessed from the LoggerNet Connect Screen "Datalogger > Setting Editor", or using Device Configuration Utility "Settings Editor" tab. Set "FTP Enabled" to "1" to enable FTP service. The default is "0".
+**Note 1:** Settings can be accessed from the LoggerNet Connect Screen "Datalogger > Setting Editor", or using Device Configuration Utility "Settings Editor" tab. Set "FTP Enabled" to "1" to enable the FTP service. The default is "0".
 
-**Note 2:** Datalogger IP address and the FTP server IP address need to be in the same range. The easiest way would be to assign them static IP addresses, for instance, 192.168.5.1/24 and 192.168.5.2/24.
+**Note 2:** Datalogger IP address and the FTP server IP address need to be in the same range. The easiest way would be to assign them static IP addresses, for instance, 192.168.5.2/24 and 192.168.5.5/24.
 
 [FTP Streaming Manual](https://s.campbellsci.com/documents/us/technical-papers/ftp-streaming.pdf)
 
