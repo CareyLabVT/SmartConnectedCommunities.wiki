@@ -1,18 +1,6 @@
 To install prerequisites:
 
 ```
-sudo vi /etc/apt/sources.list
-```
-
-Add the following line:
-
-```
-deb http://us.archive.ubuntu.com/ubuntu bionic main universe
-```
-
-Then:
-
-```
 sudo apt update && sudo apt install git gfortran-8 libnetcdf-dev libgd-dev -y
 ```
 
