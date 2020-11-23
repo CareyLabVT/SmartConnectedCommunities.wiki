@@ -34,8 +34,8 @@ cd libplot
 make
 cd ..
 
-git clone https://github.com/AquaticEcoDynamics/libaed2.git
-cd libaed2
+git clone https://github.com/AquaticEcoDynamics/libaed-water.git
+cd libaed-water
 F90=gfortran-8 make
 cd ..
 
