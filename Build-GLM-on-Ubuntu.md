@@ -1,3 +1,5 @@
+**Note:*** These instructions have been tested on Ubuntu 20.04.
+
 To install prerequisites:
 
 ```
