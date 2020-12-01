@@ -20,24 +20,34 @@ mkdir AquaticEcoDynamics
 cd AquaticEcoDynamics
 
 git clone https://github.com/AquaticEcoDynamics/libplot.git
-cd libplot
-make
-cd ..
 
 git clone https://github.com/AquaticEcoDynamics/libaed-water.git
-cd libaed-water
-F90=gfortran-8 make
-cd ..
 
 git clone https://github.com/AquaticEcoDynamics/libutil.git
-cd libutil
-F90=gfortran-8 make
-cd ..
 
 git clone https://github.com/AquaticEcoDynamics/GLM.git
 cd GLM
-FC=gfortran-8 ./build_glm.sh
+```
 
+Edit `GLM_CONFIG` file:
+
+```
+vi GLM_CONFIG
+```
+
+Change `WITH_PLOTS` value from `TRUE` to `FALSE`:
+
+```
+export WITH_PLOTS=false
+```
+
+Then build the GLM:
+
+```
+FC=gfortran-8 ./build_glm.sh
+```
+
+```
 sudo ln -s $(realpath glm) /usr/local/bin
 ```
 
