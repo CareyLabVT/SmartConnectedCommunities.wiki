@@ -3,13 +3,13 @@
 To install prerequisites:
 
 ```
-sudo apt update && sudo apt install git gfortran-8 libnetcdf-dev libgd-dev -y
+sudo apt update && sudo apt install vim build-essential git gfortran-8 libnetcdf-dev libgd-dev -y
 ```
 
 Make gfortran-8 the default gfortran:
 
 ```
-sudo rm /usr/bin/gfortran
+sudo rm -rf /usr/bin/gfortran
 sudo ln -s /usr/bin/gfortran-8 /usr/bin/gfortran
 ```
 
@@ -39,6 +39,45 @@ Change `WITH_PLOTS` value from `TRUE` to `FALSE`:
 
 ```
 export WITH_PLOTS=false
+```
+
+Change `export AED2DIR` value:
+
+```
+export AED2DIR=${CURDIR}/../libaed-water
+```
+
+The final content should be similar to the following:
+
+```
+#
+# These are settings used for building glm
+#
+
+#export FABM=true
+export AED2=false
+export AED=true
+export USE_DL=false
+export WITH_PLOTS=false
+export WITH_XPLOTS=false
+
+# The build scripts will look for gfortran-8, gfortran then ifort; these can
+# be used to override
+# export FC=ifort
+# export FC=gfortran
+
+# The default is MacPorts : uncomment the next line if you use "homebrew"
+# the build_glm.sh scripts will try to auto-configure this
+#export HOMEBREW=true
+
+export CURDIR=`pwd`
+export FABMDIR=${CURDIR}/../fabm-git
+export PLOTDIR=${CURDIR}/../libplot
+export AED2DIR=${CURDIR}/../libaed-water
+export AED2PLS=${CURDIR}/../libaed2-plus
+export UTILDIR=${CURDIR}/../libutil
+
+export GLM_CONFIGURED=true
 ```
 
 Then build the GLM:
